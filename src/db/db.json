@@ -1,0 +1,68 @@
+{
+    "categories": [
+        {
+            "id": 1,
+            "title": "Fridges"
+        },
+        {
+            "id": 3,
+            "title": "Televisions"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "catId": 1,
+            "price": "₹41,699",
+            "title": "Beko Freestanding Frost Free Fridge Freezer with Freezer Guard",
+            "img": "https://storage.beko.co.uk/beko2015products/large/7294846366_LO3_20240725_124749_3.png",
+            "description": "Packed with clever features designed to make your life easier, this advanced Freestanding Frost Free Fridge Freezer will fit perfectly in your home. While our Frost-Free technology means you'll never have to manually defrost your freezer, the FreezerGuard feature allows your appliance can be kept anywhere in the home, withstanding temperatures as low as -15°C.",
+            "features": ["Frost Free","Freezer Guard Technology","LED Lighting"]
+        },
+        {
+            "id": 2,
+            "catId": 1,
+            "price": "₹71,990",
+            "title": "Whirlpool 570 L Frost Free Side by Side Inverter Technology Star Refrigerator  (Silver, WS SBS 570 STEEL (SH))",
+            "img": "https://whirlpoolindia.vtexassets.com/assets/vtex/assets-builder/whirlpoolindia.whirlpoolindia-store/1.0.13/images/ref06___27f10c5b02f255d68d5f48551097962c.png",
+            "description": "Featuring a spacious design, this refrigerator is your one-stop solution for all your food storage needs. It comes equipped with the Intellisense Inverter technology and the Adaptive Intelligence technology to maintain the right temperature and humidity levels inside the refrigerator, thereby ensuring enhanced cooling.",
+            "features": ["570 L : Good for large families","Intellisense Inverter","Frost Free : Auto fridge defrost to stop ice-build up"]
+        },
+        {
+            "id": 3,
+            "catId": 1,
+            "price": "₹14,990",
+            "title": "Haier 190 L, Direct Cool, Single Door, 4 Star Refrigerator with Toughned Glass Shelves, Large Vegetable Box (DAZZLE STEEL, HED-204DS-P)",
+            "img": "https://m.media-amazon.com/images/I/51fBESl4S1L._SX679_.jpg",
+            "description": "Stylish Single Door Refrigerator with Modern Dazzle Steel. Enjoy powerful cooling that can last longer. Suitable for families with 2 to 3 members or bachelors | Freezer capacity: 14 Ltr , Fresh food capacity: 176 Ltr. he product comes with a 1 year comprehensive warranty on Product and a 10 years warranty on the compressor.",
+            "features": ["Capacity: 190 litres","Configuration: Freezer-on-Top","Energy Star: 4 Star","Compressor with Cooling technology"]
+        },
+        {
+            "id": 1,
+            "catId": 3,
+            "price": "₹12,990",
+            "title": "Samsung 80 cm (32 inches) HD Ready Smart LED TV UA32T4380AKXXL (Glossy Black)",
+            "img": "https://m.media-amazon.com/images/I/71JQ3kUrR9L._SX679_.jpg",
+            "description": "HD Ready (1366x768) | Refresh Rate: 60 hertz. 2 HDMI ports to connect set top box, Blu Ray players, gaming console | 1 USB ports to connect hard drives and other USB devices. 20 Watts Output | Dolby Digital Plus. 1 year comprehensive warranty plus additional 1 years on panel by brand from date of invoice",
+            "features": ["Screen Size: 32 Inches","Supported Apps : Netflix, Youtube, Prime Video, Hotstar, SonyLiv, Hungama, JioCinema, Zee5, Eros Now, Oxygen Play","1 LED TV, 1 User Manual, 1 Warranty Card, 1 Remote Control, 2 AAA Batteries, Wall Mount / Table Top will be provided at the time of installation based on customer preferences."]
+        },
+        {
+            "id": 2,
+            "catId": 3,
+            "price": "₹13,490",
+            "title": "LG 80 cm (32 inches) HD Ready Smart LED TV 32LM563BPTC (Dark Iron Gray)",
+            "img": "https://m.media-amazon.com/images/I/81Tfy967TKL._SX679_.jpg",
+            "description": "HD Ready (1366x768) | Refresh Rate: 50 hertz. 2 HDMI ports to connect set top box, Blu Ray players, gaming console | 1 USB ports to connect hard drives and other USB devices. 10 Watts Output I 2 Speakers | DTS Virtual:X | Sound Type : Down Firing. 1-Year LG India Standard Warranty on Product from the date of purchase (T&C Apply)",
+            "features": ["Display: Active HDR | Display Type: Flat | BackLight Module: Slim LED","Screen Size: 32 Inches","Included Components: 1 LED TV, 1 Table Top Stand, 1 User Manual, 1 Warranty Card, 1 Remote Control, 2 AAA Batteries"]
+        },
+        {
+            "id": 3,
+            "catId": 3,
+            "price": "₹23,999",
+            "title": "Xiaomi 108 cm (43 inches) A Pro 4K Dolby Vision Smart Google TV L43MA-AUIN (Black)",
+            "img": "https://m.media-amazon.com/images/I/71HI+VF6ZXL._SX679_.jpg",
+            "description": "30 Watts Output | Dolby Audio | DTS-X | DTS Virtual: X. Google TV | In-Built WiFi | Screen Mirroring | 2GB RAM | 8GB ROM | Supported Apps: Netflix, Prime Video, YouTube, Disney+Hotstar, etc. | Google Assistant. 1 year comprehensive warranty on product and 1 year additional on Panel provided by the brand from the date of purchase",
+            "features": ["Resolution : 4K Ultra HD (3840 x 2160) | Refresh Rate : 60 Hertz","Connectivity: Dual Band Wi-Fi | 3 HDMI ports to connect latest gaming consoles, set top box, Blu-ray Players | 2 USB ports to connect hard drives and other USB devices | ALLM | eARC | Bluetooth 5.0 | Optical | Ethernet","Smart TV Features: Google TV | In-Built WiFi | Screen Mirroring | 2GB RAM | 8GB ROM | Supported Apps: Netflix, Prime Video, YouTube, Disney+Hotstar, etc. | Google Assistant"]
+        }
+    ]
+}
